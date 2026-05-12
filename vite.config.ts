@@ -1,8 +1,13 @@
 import { defineConfig, loadEnv } from "vite";
-import uni from "@dcloudio/vite-plugin-uni";
+import vitePluginUni from "@dcloudio/vite-plugin-uni";
 
 import Components from "@uni-helper/vite-plugin-uni-components";
 import { WotResolver } from "@uni-helper/vite-plugin-uni-components/resolvers";
+
+type UniPlugin = typeof import("@dcloudio/vite-plugin-uni").default;
+
+const uniModule = vitePluginUni as unknown as { default?: UniPlugin };
+const uni = uniModule.default ?? (vitePluginUni as unknown as UniPlugin);
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd());

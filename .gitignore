@@ -1,0 +1,29 @@
+.DS_Store
+/node_modules
+/build
+/dist
+/nginx_local
+yarn.lock
+package-lock.json
+
+# local env files
+*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+ossutil_output/
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.log
+node_modules
+components.d.ts
